@@ -1,0 +1,65 @@
+.list-container {
+  width: 100%;
+  margin-top: 20px;
+  background-color: rgb(41, 41, 70);
+ 
+}
+
+.list-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;     
+  margin-bottom: 20px;
+}
+
+
+.list-header h3 {
+  margin: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 30px;
+  color:white;
+  text-shadow: 2px 2px 2px whitesmoke;
+}
+
+.main-content {
+
+  margin-top: 20px;
+  background-color: white;
+ 
+}
+
+.main-content p{
+  margin: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  
+}
+
+.items-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding: 30px;
+  background-color: rgb(255, 255, 255);
+}
+
+.bookmark-item {
+  background-color: rgb(194, 194, 255);
+  padding: 10px 15px;
+  border-radius: 2px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-width: 200px;
+}
+
+.bookmark-item a {
+  color: rgb(0, 0, 238); 
+  text-decoration: underline;
+  font-weight: bold;
+  font-size: 16px;
+}

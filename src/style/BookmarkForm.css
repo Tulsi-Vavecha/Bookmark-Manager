@@ -1,0 +1,89 @@
+.header-text {
+  padding: 5px;
+  text-align: center;
+  background: #fff;
+  margin-bottom: 37px;
+
+}
+
+.header-text p{
+  font-size: 23px;
+  margin:-25px;
+}
+
+.BookmarkForm-box {
+  background-color: rgb(240, 244, 248);
+  padding: 29px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.react-datepicker-wrapper {
+  width: 100%;
+}
+
+.form-card {
+  background-color: white;
+  padding: 50px;
+  width: 100%;
+  max-width: 450px;
+  border-radius: 4px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  text-align: center;
+  position: relative;
+  /* Needed for z-index */
+}
+
+.plus-add-btn {
+  pointer-events: auto !important;
+  z-index: 999;
+  transition: transform 0.2s, background-color 0.3s;
+  text-shadow: none !important;
+}
+
+.plus-add-btn:hover {
+  background-color: #07448659 !important;
+  transform: scale(1.1);
+}
+
+.plus-add-btn:active {
+  transform: scale(0.9);
+}
+
+/* Animation for when the extra field appears */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Rest of your existing styles */
+.input-group {
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+.main-input {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+.submit-btn button {
+  background-color: rgb(30, 30, 45);
+  color: white;
+  padding: 10px 45px;
+  border-radius: 2px;
+  font-weight: bold;
+  cursor: pointer;
+}
